@@ -702,3 +702,7 @@ The GCM authentication tag means any modification to the ciphertext is detected 
 | Translated profiles are "partial" | Open the migration report for that profile. Migration notes identify which specific settings could not be mapped and whether a manual V1 payload rebuild in the WS1 console is needed |
 | Scheduled runs are not firing | Confirm the container is running. Schedules only fire while the server process is up. Check `docker logs superposition` for scheduler startup messages |
 | Change detection is flagging everything as updated on every run | Attach the built-in "Default ignore patterns" change detection policy to the sync. Volatile fields like timestamps and version counters are excluded from the diff when this policy is attached |
+
+## License
+
+Released under the [MIT License](LICENSE). Use is also subject to the Omnissa Flings License Agreement.
